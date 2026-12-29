@@ -13,7 +13,7 @@ Cartridge is a game library tracker inspired by Goodreads, built for gamers who 
 
 ## Project Specifications
 - Web app built with React, backend API built with Node.js and Express
-- Mobile app built with React Native, targeting iOS and Android
+- Mobile app built with Flutter, targeting iOS and Android
 - Data is stored in a MongoDB database
 - The frontend communicates with the backend through a REST API
 - Hosted on DigitalOcean
